@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Glow Up with Vivian</title>
+  <meta name="description" content="Explore articles on self-improvement, student life, money tips, and lifestyle. Find practical advice to help you grow and glow up.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+  <script>(function(){const t=localStorage.getItem('glow-up-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');})()</script>
+</head>
+<body>
+
+  <!-- ══════════ NAVIGATION ══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" id="nav-logo">
+        <img src="images/logo-icon.png" alt="" class="logo-icon">Glow Up<span class="logo-dot"></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link" id="nav-home">Home</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
+        <a href="blog.html" class="nav-link active" id="nav-blog">Blog</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+      </div>
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle dark mode">
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <button class="nav-search-btn" id="search-open-btn" aria-label="Open search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+        <div class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════ SEARCH OVERLAY ══════════ -->
+  <div class="search-overlay" id="search-overlay">
+    <button class="search-close" id="search-close-btn" aria-label="Close search">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <div class="search-overlay-content">
+      <input type="text" class="search-overlay-input" id="search-input" placeholder="Search articles..." autocomplete="off">
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- ══════════ PAGE HEADER ══════════ -->
+  <header class="page-header" id="blog-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span>Blog</span>
+      </div>
+      <h1>The Blog</h1>
+      <p>Practical tips, honest advice, and everything you need to level up your life.</p>
+    </div>
+  </header>
+
+  <!-- ══════════ BLOG FILTERS ══════════ -->
+  <div class="blog-filters" id="blog-filters">
+    <div class="container">
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all" id="filter-all">All Posts</button>
+        <button class="filter-tab" data-filter="self-improvement" id="filter-self-improvement">Self-Improvement</button>
+        <button class="filter-tab" data-filter="student-life" id="filter-student-life">Student Life</button>
+        <button class="filter-tab" data-filter="money" id="filter-money">Money & Side Hustles</button>
+        <button class="filter-tab" data-filter="lifestyle" id="filter-lifestyle">Lifestyle & Glow Up</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════ BLOG GRID ══════════ -->
+  <section class="blog-content section" id="blog-content">
+    <div class="container">
+      <div class="blog-grid">
+
+        <!-- Blog Card 1 -->
+        <article class="article-card reveal" data-category="self-improvement" id="blog-card-1">
+          <div class="article-card-image">
+            <img src="images/blog-habits.png" alt="Morning habits — healthy routine flat lay">
+            <span class="article-card-tag">Self-Improvement</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>March 25, 2026</span>
+              <span class="dot"></span>
+              <span>6 min read</span>
+            </div>
+            <h3>10 Morning Habits That Changed My Life</h3>
+            <p>Start your day right with these simple but powerful morning habits that'll make you feel unstoppable.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="article-card reveal" data-category="money" id="blog-card-2" style="transition-delay: 0.1s;">
+          <div class="article-card-image">
+            <img src="images/blog-hustle.png" alt="Side hustles — working at a coffee shop">
+            <span class="article-card-tag">Money</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>March 20, 2026</span>
+              <span class="dot"></span>
+              <span>8 min read</span>
+            </div>
+            <h3>5 Side Hustles for University Students</h3>
+            <p>Real ways to make money while still being a full-time student. No MLMs, I promise.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="article-card reveal" data-category="self-improvement" id="blog-card-3" style="transition-delay: 0.2s;">
+          <div class="article-card-image">
+            <img src="images/blog-confidence.png" alt="Building confidence — self-care routine">
+            <span class="article-card-tag">Self-Improvement</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>March 15, 2026</span>
+              <span class="dot"></span>
+              <span>5 min read</span>
+            </div>
+            <h3>How to Build Confidence From Scratch</h3>
+            <p>A realistic, step-by-step guide to becoming the most confident version of yourself.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 4 -->
+        <article class="article-card reveal" data-category="lifestyle" id="blog-card-4">
+          <div class="article-card-image">
+            <img src="images/glow-up.png" alt="Glow up checklist — self-care essentials">
+            <span class="article-card-tag">Lifestyle</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>March 10, 2026</span>
+              <span class="dot"></span>
+              <span>7 min read</span>
+            </div>
+            <h3>The Ultimate Glow Up Checklist</h3>
+            <p>Everything you need for a complete physical and mental glow up — the realistic version.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 5 -->
+        <article class="article-card reveal" data-category="money" id="blog-card-5" style="transition-delay: 0.1s;">
+          <div class="article-card-image">
+            <img src="images/money.png" alt="Saving money — budgeting essentials">
+            <span class="article-card-tag">Money</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>March 5, 2026</span>
+              <span class="dot"></span>
+              <span>6 min read</span>
+            </div>
+            <h3>How I Save 50% of My Student Income</h3>
+            <p>Practical money-saving tips that actually work — even on a tiny student budget.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 6 -->
+        <article class="article-card reveal" data-category="student-life" id="blog-card-6" style="transition-delay: 0.2s;">
+          <div class="article-card-image">
+            <img src="images/blog-productivity.png" alt="Productivity — study setup flat lay">
+            <span class="article-card-tag">Student Life</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>February 28, 2026</span>
+              <span class="dot"></span>
+              <span>5 min read</span>
+            </div>
+            <h3>How to Stop Procrastinating — For Real</h3>
+            <p>Proven strategies to beat procrastination and actually get things done this semester.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 7 -->
+        <article class="article-card reveal" data-category="student-life" id="blog-card-7">
+          <div class="article-card-image">
+            <img src="images/student-life.png" alt="Study routine — library study session">
+            <span class="article-card-tag">Student Life</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>February 22, 2026</span>
+              <span class="dot"></span>
+              <span>7 min read</span>
+            </div>
+            <h3>Building a Productive Study Routine</h3>
+            <p>Create a study schedule that actually works for your lifestyle and helps you ace your exams.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 8 -->
+        <article class="article-card reveal" data-category="self-improvement" id="blog-card-8" style="transition-delay: 0.1s;">
+          <div class="article-card-image">
+            <img src="images/blog-mindset.png" alt="Mindset shifts — meditation and wellness">
+            <span class="article-card-tag">Self-Improvement</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>February 15, 2026</span>
+              <span class="dot"></span>
+              <span>6 min read</span>
+            </div>
+            <h3>Mindset Shifts That Will Change Everything</h3>
+            <p>Powerful mental shifts that completely changed how I see the world — and how you can adopt them too.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Blog Card 9 -->
+        <article class="article-card reveal" data-category="lifestyle" id="blog-card-9" style="transition-delay: 0.2s;">
+          <div class="article-card-image">
+            <img src="images/blog-featured.png" alt="Self-care on a budget — cozy morning">
+            <span class="article-card-tag">Lifestyle</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-card-meta">
+              <span>February 10, 2026</span>
+              <span class="dot"></span>
+              <span>5 min read</span>
+            </div>
+            <h3>Self-Care on a Budget: Student Edition</h3>
+            <p>You don't need to be rich to take care of yourself. Here are affordable self-care ideas that actually work.</p>
+            <a href="blog-post.html" class="article-read-more">Read More <span>→</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ NEWSLETTER ══════════ -->
+  <section class="newsletter section" id="newsletter">
+    <div class="container">
+      <div class="newsletter-content reveal">
+        <span class="section-label" style="color: var(--color-pink);">Never Miss a Post ✨</span>
+        <h2>Get Fresh Content Weekly</h2>
+        <p>Subscribe for the latest articles on self-improvement, money tips, and everything in between.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Enter your email" required>
+          <button type="submit" class="newsletter-btn" id="newsletter-subscribe-btn">Subscribe</button>
+        </form>
+        <p class="newsletter-note">No spam, ever. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer section-sm" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Glow Up<span class="logo-dot"></span></a>
+          <p>Helping students and young adults build confidence, productivity, and a life they love. One article at a time.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" class="footer-social" aria-label="Twitter/X"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg></a>
+            <a href="#" class="footer-social" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.11v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V9.05a8.16 8.16 0 0 0 4.76 1.53V7.12a4.82 4.82 0 0 1-1-.43z"/></svg></a>
+            <a href="#" class="footer-social" aria-label="Pinterest"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12a4 4 0 1 1 8 0c0 2.22-1.8 6-4 6s-2-2-2-2"></path><path d="M9.5 16.5l-1 4.5"></path><circle cx="12" cy="12" r="10"></circle></svg></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-column">
+          <h4>Categories</h4>
+          <a href="blog.html">Self-Improvement</a>
+          <a href="blog.html">Student Life</a>
+          <a href="blog.html">Money & Side Hustles</a>
+          <a href="blog.html">Lifestyle & Glow Up</a>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Glow Up with Vivian. All rights reserved.</p>
+        <p>Made with ❤️ for dreamers and doers</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
